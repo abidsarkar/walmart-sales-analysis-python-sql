@@ -158,7 +158,7 @@ Calculate YOY change using:
 ## How to Run the Project
 1. Clone the repo
 ```bash
-git clone https://github.com/yourusername/walmart-sales-analysis-python-sql.git
+git clone https://github.com/abidsarkar/walmart-sales-analysis-python-sql.git
 ```
 2. Install dependencies
 ```bash
