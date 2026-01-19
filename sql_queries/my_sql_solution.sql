@@ -1,6 +1,7 @@
 --DROP TABLE IF EXISTS walmart;
 SELECT *
-FROM walmart;
+FROM walmart
+LIMIT 3;
 --1. Analyze Payment Methods and Sales
 -- ● Question: What are the different payment methods, and how many transactions and
 -- items were sold with each method?

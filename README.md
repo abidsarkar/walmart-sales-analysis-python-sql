@@ -2,7 +2,7 @@
 
 A complete data analytics project where I performed data extraction, preprocessing, cleaning, loading into PostgreSQL, and executed real-world business SQL queries to analyze Walmart sales across different branches, cities, and categories.
 
-This project demonstrates an end-to-end data workflow — from raw dataset → cleaned dataset → PostgreSQL → insights using SQL.
+This project demonstrates an end-to-end data workflow — from raw dataset → cleaned dataset → PostgreSQL → insights using SQL ->interactive Dashboard using Power Bi and Tableau.
 
 ---
 ## Project Overview
@@ -28,8 +28,10 @@ This project demonstrates an end-to-end data workflow — from raw dataset → c
 | **Programming**              | Python (Pandas, Psycopg2)    |
 | **Database**                 | PostgreSQL                   |
 | **Tools**                    | Jupyter Notebook, VS Code    |
-         |
+| **Dashboard**                | Power BI, Tableau            |   
 | **Dataset Source**           | Kaggle Walmart Sales Dataset |
+
+![alt text](screen_shot/deashboard-1.png)
 
 ![python](screen_shot/image.png)
 ## Project Structure
@@ -38,6 +40,8 @@ This project demonstrates an end-to-end data workflow — from raw dataset → c
 │── 📄 README.md
 │── 📁 data
 │     └── walmart_raw.csv
+│── 📁 Power Bi
+│     └── walmart deashboard.pbix
 │── 📁 python
 │     └── project.ipynb
 │     └── Requirement.txt
@@ -170,3 +174,4 @@ CREATE DATABASE walmart;
 ```
 ## Dataset Source
 [Dataset](https://www.kaggle.com/datasets/najir0123/walmart-10k-sales-datasets/code)
+![alt text](screen_shot/deshboard-2.png)
