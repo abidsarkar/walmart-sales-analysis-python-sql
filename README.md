@@ -175,3 +175,5 @@ CREATE DATABASE walmart;
 ## Dataset Source
 [Dataset](https://www.kaggle.com/datasets/najir0123/walmart-10k-sales-datasets/code)
 ![alt text](screen_shot/deshboard-2.png)
+# tableau
+![alt text](<tableau/simple dashboard.png>)
